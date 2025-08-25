@@ -1,0 +1,128 @@
+
+.start-chat-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  padding: 1.5rem;
+}
+
+.start-chat-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 2.5rem;
+  text-align: center;
+  max-width: 480px;
+  width: 100%;
+}
+
+.start-chat-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 1.25rem;
+  background: linear-gradient(135deg, #4299e1, #3182ce);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.start-chat-icon svg {
+  width: 28px;
+  height: 28px;
+  color: white;
+}
+
+.start-chat-card h2 {
+  margin: 0 0 0.75rem;
+  color: #2d3748;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.start-chat-card p {
+  color: #718096;
+  margin-bottom: 1.75rem;
+  line-height: 1.5;
+}
+
+.start-chat-button {
+  background: #4299e1;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  margin-bottom: 2rem;
+  width: 100%;
+  max-width: 220px;
+}
+
+.start-chat-button:hover:not(:disabled) {
+  background: #3182ce;
+}
+
+.start-chat-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.button-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid transparent;
+  border-top: 2px solid white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-right: 0.5rem;
+}
+
+.error-message {
+  background-color: #fed7d7;
+  color: #c53030;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid #f56565;
+  font-size: 0.9rem;
+}
+
+.support-info {
+  text-align: left;
+  background-color: #f7fafc;
+  padding: 1.25rem;
+  border-radius: 8px;
+  border-left: 4px solid #4299e1;
+}
+
+.support-info h4 {
+  margin: 0 0 0.75rem;
+  color: #2d3748;
+  font-size: 1rem;
+}
+
+.support-info ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: #718096;
+  font-size: 0.9rem;
+}
+
+.support-info li {
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+
+@media (max-width: 640px) {
+  .start-chat-card {
+    padding: 1.75rem;
+  }
+  
+  .start-chat-button {
+    max-width: none;
+ }
+}
